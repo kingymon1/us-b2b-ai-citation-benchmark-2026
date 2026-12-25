@@ -1,5 +1,7 @@
 # CitedMetrics 2026 US B2B AI Search Citation Benchmark Dataset (n=159, Anonymized)
 
+[![AI Crawler Ready](https://citedmetrics.com/api/badge.svg?domain=citedmetrics.com)](https://citedmetrics.com/check/?domain=citedmetrics.com)
+
 | Field | Value |
 | --- | --- |
 | Version | 1.0.0 |
