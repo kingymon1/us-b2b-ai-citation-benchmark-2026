@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 No unreleased changes.
 
+## [1.0.1] - 2026-12-25
+
+### Changed
+
+- Bumped dataset release metadata (`CITATION.cff`, `.zenodo.json`, `package.json`) to `1.0.1` and refreshed `CHECKSUMS.sha256` to trigger permanent Zenodo DataCite DOI archival.
+
 ## [1.0.0] - 2026-12-25
 
 Initial public release of the anonymized 2026 US B2B AI Search Citation Benchmark Dataset, published under CC-BY-4.0. Author: David King, Founder, CitedMetrics.
@@ -56,4 +62,5 @@ Five static SVG charts (`1200x630`) under `charts/`:
 - The data are observational. Reported associations between site attributes and citation outcomes do not establish causation and do not predict future citation or ranking.
 
 [Unreleased]: #unreleased
+[1.0.1]: #101---2026-12-25
 [1.0.0]: #100---2026-12-25

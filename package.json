@@ -1,6 +1,6 @@
 {
   "name": "us-b2b-ai-citation-benchmark-2026",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Anonymized CC-BY-4.0 open benchmark dataset of 159 US companies across 636 live Perplexity Sonar and ChatGPT Web Search buyer answers (December 24, 2026).",

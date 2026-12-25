@@ -2,7 +2,7 @@ cff-version: 1.2.0
 type: dataset
 title: "CitedMetrics 2026 US B2B AI Search Citation Benchmark Dataset (n=159, Anonymized)"
 message: "If you use this dataset or benchmark metrics in research, journalism, or technical analysis, please cite it using the metadata below."
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-25"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/kingymon1/us-b2b-ai-citation-benchmark-2026"
