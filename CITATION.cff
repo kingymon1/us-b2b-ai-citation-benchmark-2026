@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+type: dataset
+title: "CitedMetrics 2026 US B2B AI Search Citation Benchmark Dataset (n=159, Anonymized)"
+message: "If you use this dataset or benchmark metrics in research, journalism, or technical analysis, please cite it using the metadata below."
+version: "1.0.0"
+date-released: "2026-12-25"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/kingymon1/us-b2b-ai-citation-benchmark-2026"
+url: "https://citedmetrics.com/research/"
+authors:
+  - family-names: "King"
+    given-names: "David"
+    affiliation: "CitedMetrics"
+keywords:
+  - "generative-engine-optimization"
+  - "ai-search-visibility"
+  - "chatgpt-search"
+  - "perplexity"
+  - "b2b-saas"
+  - "cybersecurity-msp"
+  - "personal-injury-law"
+  - "dental-dso"
+  - "robots-txt"
+  - "json-ld"
+  - "benchmark-dataset"
+abstract: >-
+  Anonymized empirical benchmark of 159 US B2B companies across four verticals
+  (84 B2B SaaS, 28 Cybersecurity MSPs, 27 MedSpa and Dental DSOs, 20 Personal
+  Injury Law firms) measured across 636 live unbranded Perplexity Sonar and
+  ChatGPT Web Search answers collected on 2026-12-24, paired with technical
+  AI-readability diagnostics (robots.txt, /llms.txt, generic vs commercial
+  JSON-LD, and SSR pass rates). Zero company names, domains, emails, or PII
+  are included.
+references:
+  - type: generic
+    title: "CitedMetrics AI Citation Readiness Score (ACRS v1.0) and 3-Run Verification Standard"
+    authors:
+      - family-names: "King"
+        given-names: "David"
+        affiliation: "CitedMetrics"
+    url: "https://citedmetrics.com/methodology/"
+    year: 2026
+  - type: software
+    title: "citedmetrics-check: Open-Source RFC-9309 AI Crawler and Commercial Schema CLI"
+    authors:
+      - family-names: "King"
+        given-names: "David"
+        affiliation: "CitedMetrics"
+    repository-code: "https://github.com/kingymon1/citedmetrics-check"
+    version: "1.0.0"
+    year: 2026

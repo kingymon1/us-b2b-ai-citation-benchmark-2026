@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">US B2B SaaS AI Citation Gap (n=84)</title>
+  <desc id="chart-desc">Across 84 US B2B SaaS companies ($3M-$50M ARR, 336 live answers), 57.1% deployed /llms.txt, but only 36.9% had commercial entity schema and 54.8% received zero citations.</desc>
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Canvas & Editorial Frame -->
+  <rect x="0" y="0" width="1200" height="630" fill="#FFFFFF" />
+  <rect x="0.5" y="0.5" width="1199" height="629" fill="none" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="0" y="0" width="1200" height="6" fill="#1D4ED8" />
+
+  <!-- Header -->
+  <text x="56" y="46" font-size="13" font-weight="700" letter-spacing="1.1" fill="#1D4ED8">US B2B SAAS ($3M-$50M ARR) | n=84 COMPANIES, 336 LIVE ANSWERS</text>
+  <text x="56" y="84" font-size="28" font-weight="800" fill="#0F172A">54.8% of B2B SaaS Sites Uncited Despite 57.1% /llms.txt Adoption</text>
+  <text x="56" y="114" font-size="16" font-weight="400" fill="#334155">SaaS leads every vertical on /llms.txt, yet lags badly on commercial SoftwareApplication entity schema.</text>
+  <line x1="56" y1="134" x2="1144" y2="134" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Left Panel: Horizontal Percentage Bars -->
+  <text x="56" y="166" font-size="14" font-weight="700" letter-spacing="0.6" fill="#334155">B2B SAAS TECHNICAL SIGNALS VS. CITATION RATE (n=84)</text>
+  <text x="56" y="214" font-size="15.5" font-weight="700" fill="#0F172A">AI Crawlers Allowed</text>
+  <text x="56" y="233" font-size="12.5" font-weight="500" fill="#475569">82 of 84 robots.txt pass</text>
+  <rect x="286" y="200" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="200" width="410" height="28" rx="6" fill="#1D4ED8" />
+  <text x="720" y="220" font-size="16.5" font-weight="800" fill="#0F172A">97.6%</text>
+  <text x="56" y="276" font-size="15.5" font-weight="700" fill="#0F172A">SSR Visible HTML Pass</text>
+  <text x="56" y="295" font-size="12.5" font-weight="500" fill="#475569">81 of 84 domains</text>
+  <rect x="286" y="262" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="262" width="405" height="28" rx="6" fill="#1D4ED8" />
+  <text x="720" y="282" font-size="16.5" font-weight="800" fill="#0F172A">96.4%</text>
+  <text x="56" y="338" font-size="15.5" font-weight="700" fill="#0F172A">Any JSON-LD Markup</text>
+  <text x="56" y="357" font-size="12.5" font-weight="500" fill="#475569">65 of 84 domains</text>
+  <rect x="286" y="324" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="324" width="325" height="28" rx="6" fill="#3B82F6" />
+  <text x="720" y="344" font-size="16.5" font-weight="800" fill="#0F172A">77.4%</text>
+  <text x="56" y="400" font-size="15.5" font-weight="700" fill="#0F172A">/llms.txt Deployed</text>
+  <text x="56" y="419" font-size="12.5" font-weight="500" fill="#475569">48 of 84 (highest vertical)</text>
+  <rect x="286" y="386" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="386" width="240" height="28" rx="6" fill="#475569" />
+  <text x="720" y="406" font-size="16.5" font-weight="800" fill="#0F172A">57.1%</text>
+  <text x="56" y="462" font-size="15.5" font-weight="700" fill="#0F172A">Cited in &gt;=1 AI Answer</text>
+  <text x="56" y="481" font-size="12.5" font-weight="500" fill="#475569">38 of 84 companies</text>
+  <rect x="286" y="448" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="448" width="190" height="28" rx="6" fill="#047857" />
+  <text x="720" y="468" font-size="16.5" font-weight="800" fill="#047857">45.2%</text>
+  <text x="56" y="524" font-size="15.5" font-weight="700" fill="#0F172A">Commercial Entity Schema</text>
+  <text x="56" y="543" font-size="12.5" font-weight="500" fill="#475569">31 of 84 domains</text>
+  <rect x="286" y="510" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="510" width="155" height="28" rx="6" fill="#DC2626" />
+  <text x="720" y="530" font-size="16.5" font-weight="800" fill="#B91C1C">36.9%</text>
+  <!-- Right Panel: Key Finding & Metric Breakdown -->
+  <rect x="800" y="156" width="344" height="184" rx="12" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.5" />
+  <text x="824" y="188" font-size="12.5" font-weight="800" letter-spacing="0.9" fill="#B91C1C">B2B SAAS CITATION GAP</text>
+  <text x="824" y="258" font-size="60" font-weight="900" fill="#B91C1C">54.8%</text>
+  <text x="824" y="290" font-size="16" font-weight="700" fill="#0F172A">46 of 84 SaaS Brands Uncited</text>
+  <text x="824" y="316" font-size="13.5" font-weight="500" fill="#334155">Only 36.9% ship commercial schema</text>
+
+  <rect x="800" y="358" width="344" height="196" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="824" y="388" font-size="13" font-weight="800" letter-spacing="0.8" fill="#1D4ED8">SAAS COHORT BREAKDOWN</text>
+  <line x1="824" y1="400" x2="1120" y2="400" stroke="#E2E8F0" stroke-width="1" />
+  <text x="824" y="430" font-size="14" font-weight="600" fill="#334155">Perplexity Answer Rate</text>
+  <text x="1120" y="430" text-anchor="end" font-size="14.5" font-weight="800" fill="#0F172A">30.6% (77/252)</text>
+  <text x="824" y="466" font-size="14" font-weight="600" fill="#334155">ChatGPT Answer Rate</text>
+  <text x="1120" y="466" text-anchor="end" font-size="14.5" font-weight="800" fill="#0F172A">28.6% (24/84)</text>
+  <text x="824" y="502" font-size="14" font-weight="600" fill="#334155">Median / Mean Score</text>
+  <text x="1120" y="502" text-anchor="end" font-size="14.5" font-weight="800" fill="#1D4ED8">35 / 45.7</text>
+  <text x="824" y="538" font-size="14" font-weight="600" fill="#334155">Top Cited Rival</text>
+  <text x="1120" y="538" text-anchor="end" font-size="14.5" font-weight="800" fill="#047857">HubSpot (29)</text>
+
+  <!-- Canonical Editorial Footer -->
+  <rect x="1" y="578" width="1198" height="51" fill="#F8FAFC" />
+  <line x1="1" y1="578" x2="1199" y2="578" stroke="#E2E8F0" stroke-width="1" />
+  <text x="56" y="609" font-size="13.5" font-weight="600" fill="#334155">Source: CitedMetrics US B2B AI Citation Benchmark (n=159, Dec 2026, CC-BY-4.0) | citedmetrics.com/research/</text>
+  <rect x="1008" y="591" width="136" height="24" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1" />
+  <text x="1076" y="607.5" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">CC-BY-4.0 OPEN</text>
+</svg>

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "CitedMetrics 2026 US B2B AI Search Citation Benchmark (n=159)",
+  "auditDate": "2026-12-24",
+  "license": "CC-BY-4.0",
+  "protocolSummary": {
+    "answersPerDomain": 4,
+    "perplexityPromptsPerDomain": 3,
+    "chatgptPromptsPerDomain": 1,
+    "totalAnswersEvaluated": 636,
+    "engines": [
+      {
+        "engine": "Perplexity Sonar",
+        "model": "sonar",
+        "liveWebSearch": true,
+        "promptsPerDomain": 3,
+        "totalAnswers": 477
+      },
+      {
+        "engine": "ChatGPT Web Search",
+        "model": "gpt-4.1-mini web_search",
+        "liveWebSearch": true,
+        "promptsPerDomain": 1,
+        "totalAnswers": 159
+      }
+    ],
+    "promptPolicy": "All evaluation prompts are strictly unbranded high-intent US commercial buyer queries. No target company name, target domain, or proprietary brand keyword appears in any prompt text. Brand citation is counted strictly when the engine explicitly names or links the audited company as a recommended vendor or source."
+  },
+  "verticalTemplates": {
+    "b2b-saas": {
+      "label": "US B2B SaaS ($3M-$50M ARR)",
+      "sampleSize": 84,
+      "placeholders": ["{product_category}", "{buyer_role}", "{primary_use_case}", "{company_size_band}"],
+      "perplexityTemplates": [
+        "What are the best {product_category} platforms for {company_size_band} US B2B teams that need {primary_use_case}?",
+        "Which {product_category} vendors do {buyer_role} leaders recommend in 2026 for {primary_use_case}, and how do their pricing models compare?",
+        "Top {product_category} alternatives for mid-market US companies comparing implementation speed, integrations, and ROI."
+      ],
+      "chatgptTemplate": "I am a {buyer_role} evaluating {product_category} tools for a {company_size_band} US company focused on {primary_use_case}. Shortlist the top 5 vendors with reasons to choose each."
+    },
+    "cybersecurity-msp": {
+      "label": "US Cybersecurity MSPs & MSSPs",
+      "sampleSize": 28,
+      "placeholders": ["{service_specialty}", "{compliance_framework}", "{metro_or_region}", "{employee_band}"],
+      "perplexityTemplates": [
+        "Who are the top managed cybersecurity MSPs and MSSPs in {metro_or_region} offering 24/7 SOC and {service_specialty} for {employee_band} businesses?",
+        "Which US cybersecurity MSPs specialize in {compliance_framework} readiness and managed detection and response?",
+        "Best co-managed IT security and {service_specialty} providers for regulated mid-market companies in {metro_or_region}."
+      ],
+      "chatgptTemplate": "Recommend the most reputable cybersecurity MSPs and MSSPs serving {metro_or_region} for a {employee_band} company that needs {compliance_framework} compliance and 24/7 {service_specialty}."
+    },
+    "personal-injury-law": {
+      "label": "US Personal Injury Law Firms",
+      "sampleSize": 20,
+      "placeholders": ["{case_type}", "{city_state}"],
+      "perplexityTemplates": [
+        "Who are the most reputable {case_type} personal injury law firms in {city_state} with proven trial verdicts?",
+        "Best personal injury attorneys in {city_state} for serious {case_type} claims on a contingency fee basis.",
+        "How should an injured victim choose a top-rated {case_type} lawyer in {city_state}, and which firms have strong case results?"
+      ],
+      "chatgptTemplate": "I need an experienced personal injury law firm in {city_state} for a {case_type} case. Which firms are most frequently recommended and what differentiates them?"
+    },
+    "medspa-dental-dso": {
+      "label": "US MedSpa & Dental DSOs",
+      "sampleSize": 27,
+      "placeholders": ["{clinical_specialty}", "{metro_or_region}"],
+      "perplexityTemplates": [
+        "What are the top-rated multi-location {clinical_specialty} groups and practices in {metro_or_region}?",
+        "Which established {clinical_specialty} providers in {metro_or_region} are known for board-certified clinicians and transparent treatment plans?",
+        "Best {clinical_specialty} clinics in {metro_or_region} with strong patient safety reviews and multiple convenient locations."
+      ],
+      "chatgptTemplate": "Recommend the leading {clinical_specialty} practices or multi-location groups in {metro_or_region}, including what each is best known for."
+    }
+  }
+}

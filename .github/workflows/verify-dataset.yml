@@ -1,0 +1,122 @@
+name: Verify Dataset Reproducibility & Privacy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-dataset:
+    name: Checksums, Node/Python Reproducibility, Metadata & Privacy Gate
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify SHA-256 checksums
+        run: sha256sum -c CHECKSUMS.sha256
+
+      - name: Verify Apache Parquet binary magic bytes
+        run: |
+          python3 -c '
+          data = open("data/dataset-2026.parquet", "rb").read()
+          assert len(data) > 100, f"Parquet file too small: {len(data)} bytes"
+          assert data[:4] == b"PAR1" and data[-4:] == b"PAR1", "Invalid Apache Parquet PAR1 magic bytes"
+          print(f"Verified Apache Parquet binary header/footer: {len(data)} bytes")
+          '
+
+      - name: Reproduce all benchmark metrics in Node.js (stdlib)
+        run: node analysis/reproduce_metrics.mjs
+
+      - name: Reproduce all benchmark metrics in Python 3.12 (stdlib)
+        run: python3 analysis/reproduce_metrics.py
+
+      - name: Run Node dataset integrity, schema parity & zero-PII test suite
+        run: node --test
+
+      - name: Validate .zenodo.json, CITATION.cff, datapackage.json, Kaggle & Hugging Face metadata
+        run: |
+          node -e '
+            const fs = require("fs");
+
+            const zenodo = JSON.parse(fs.readFileSync(".zenodo.json", "utf8"));
+            if (zenodo.upload_type !== "dataset") throw new Error(".zenodo.json upload_type must be dataset");
+            if (String(zenodo.license || "").toLowerCase() !== "cc-by-4.0") throw new Error(".zenodo.json license must be cc-by-4.0");
+            if (!Array.isArray(zenodo.creators) || zenodo.creators.length === 0) throw new Error(".zenodo.json missing creators");
+            if (!Array.isArray(zenodo.related_identifiers) || zenodo.related_identifiers.length < 2) throw new Error(".zenodo.json missing related_identifiers");
+
+            const cff = fs.readFileSync("CITATION.cff", "utf8");
+            for (const [label, re] of [
+              ["cff-version 1.2.0", /^cff-version:\s*["\x27]?1\.2\.0["\x27]?$/m],
+              ["type dataset", /^type:\s*["\x27]?dataset["\x27]?$/m],
+              ["license CC-BY-4.0", /^license:\s*["\x27]?CC-BY-4\.0["\x27]?$/m],
+              ["title", /^title:\s*\S/m],
+              ["authors", /^authors:\s*$/m],
+            ]) {
+              if (!re.test(cff)) throw new Error("CITATION.cff missing: " + label);
+            }
+
+            const dp = JSON.parse(fs.readFileSync("data/datapackage.json", "utf8"));
+            if (!Array.isArray(dp.resources) || dp.resources.length === 0) throw new Error("data/datapackage.json missing resources");
+            for (const r of dp.resources) {
+              const rel = r.path.startsWith("data/") ? r.path : "data/" + r.path;
+              if (!fs.existsSync(rel) && !fs.existsSync(r.path)) throw new Error("datapackage resource missing: " + r.path);
+            }
+
+            const kaggle = JSON.parse(fs.readFileSync("kaggle/dataset-metadata.json", "utf8"));
+            if (!kaggle.id || !kaggle.title) throw new Error("kaggle/dataset-metadata.json missing id/title");
+            if (String(kaggle.subtitle || "").length > 80) throw new Error("kaggle subtitle exceeds 80 chars");
+            if (!Array.isArray(kaggle.licenses) || !kaggle.licenses.some((l) => l.name === "CC-BY-4.0")) {
+              throw new Error("kaggle/dataset-metadata.json missing CC-BY-4.0 license");
+            }
+
+            const hf = fs.readFileSync("huggingface/README.md", "utf8");
+            if (!hf.startsWith("---\n") || !hf.includes("license: cc-by-4.0")) {
+              throw new Error("huggingface/README.md missing valid YAML front-matter or cc-by-4.0 license");
+            }
+
+            console.log("ALL 5 ACADEMIC & REGISTRY METADATA FILES VALIDATED PASS");
+          '
+
+      - name: Verify repository hygiene (0 secrets, 0 em/en-dashes)
+        run: |
+          node -e '
+            const fs = require("fs");
+            const path = require("path");
+            const textExts = new Set([".md", ".json", ".csv", ".cff", ".yml", ".yaml", ".mjs", ".py", ".svg", ".txt", ".sha256"]);
+            const secretRe = new RegExp(
+              ["sk" + "_live_", "rk" + "_live_", "wh" + "sec_", "gh" + "p_", "gh" + "o_", "sh" + "pat_[a-f0-9]{20}", "AI" + "zaSy", "AK" + "IA[0-9A-Z]{16}"].join("|")
+            );
+            let checked = 0;
+            function walk(dir) {
+              for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+                if (ent.name === ".git" || ent.name === "node_modules") continue;
+                const full = path.join(dir, ent.name);
+                if (ent.isDirectory()) { walk(full); continue; }
+                const ext = path.extname(ent.name).toLowerCase();
+                if (!textExts.has(ext) && ent.name !== "LICENSE") continue;
+                const txt = fs.readFileSync(full, "utf8");
+                checked += 1;
+                if (/[\u2013\u2014]/.test(txt)) throw new Error("Em/en-dash found in " + full);
+                if (secretRe.test(txt)) throw new Error("Secret pattern found in " + full);
+              }
+            }
+            walk(".");
+            console.log("Hygiene passed across " + checked + " text files");
+          '

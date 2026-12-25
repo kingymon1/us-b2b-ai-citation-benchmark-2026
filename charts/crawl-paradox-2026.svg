@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">The 2026 AI Citation Crawl Paradox (n=159)</title>
+  <desc id="chart-desc">Across 159 US B2B companies (636 live AI answers), 96.2% allow AI crawlers and 96.9% pass SSR HTML checks, yet 67.3% (107/159) received zero brand citations.</desc>
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Canvas & Editorial Frame -->
+  <rect x="0" y="0" width="1200" height="630" fill="#FFFFFF" />
+  <rect x="0.5" y="0.5" width="1199" height="629" fill="none" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="0" y="0" width="1200" height="6" fill="#1D4ED8" />
+
+  <!-- Header -->
+  <text x="56" y="46" font-size="13" font-weight="700" letter-spacing="1.1" fill="#1D4ED8">CITEDMETRICS 2026 BENCHMARK | ALL 4 US VERTICALS (n=159, 636 LIVE ANSWERS)</text>
+  <text x="56" y="84" font-size="28" font-weight="800" fill="#0F172A">96.2% Allow AI Crawlers, Yet 67.3% Get Zero Citations</text>
+  <text x="56" y="114" font-size="16" font-weight="400" fill="#334155">Crawler access and SSR markup are baseline hygiene. Commercial schema and third-party authority drive shortlists.</text>
+  <line x1="56" y1="134" x2="1144" y2="134" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Left Panel: Horizontal Percentage Bars -->
+  <text x="56" y="166" font-size="14" font-weight="700" letter-spacing="0.6" fill="#334155">TECHNICAL READINESS VS. LIVE CITATION OUTCOME (n=159)</text>
+  <text x="56" y="214" font-size="15.5" font-weight="700" fill="#0F172A">SSR Visible HTML Pass</text>
+  <text x="56" y="233" font-size="12.5" font-weight="500" fill="#475569">154 of 159 domains</text>
+  <rect x="286" y="200" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="200" width="407" height="28" rx="6" fill="#1D4ED8" />
+  <text x="720" y="220" font-size="16.5" font-weight="800" fill="#0F172A">96.9%</text>
+  <text x="56" y="276" font-size="15.5" font-weight="700" fill="#0F172A">AI Crawlers Allowed</text>
+  <text x="56" y="295" font-size="12.5" font-weight="500" fill="#475569">153 of 159 robots.txt pass</text>
+  <rect x="286" y="262" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="262" width="404" height="28" rx="6" fill="#1D4ED8" />
+  <text x="720" y="282" font-size="16.5" font-weight="800" fill="#0F172A">96.2%</text>
+  <text x="56" y="338" font-size="15.5" font-weight="700" fill="#0F172A">Any JSON-LD Markup</text>
+  <text x="56" y="357" font-size="12.5" font-weight="500" fill="#475569">132 of 159 domains</text>
+  <rect x="286" y="324" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="324" width="349" height="28" rx="6" fill="#3B82F6" />
+  <text x="720" y="344" font-size="16.5" font-weight="800" fill="#0F172A">83.0%</text>
+  <text x="56" y="400" font-size="15.5" font-weight="700" fill="#0F172A">/llms.txt Deployed</text>
+  <text x="56" y="419" font-size="12.5" font-weight="500" fill="#475569">79 of 159 domains</text>
+  <rect x="286" y="386" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="386" width="209" height="28" rx="6" fill="#64748B" />
+  <text x="720" y="406" font-size="16.5" font-weight="800" fill="#0F172A">49.7%</text>
+  <text x="56" y="462" font-size="15.5" font-weight="700" fill="#0F172A">Commercial Entity Schema</text>
+  <text x="56" y="481" font-size="12.5" font-weight="500" fill="#475569">64 of 159 domains</text>
+  <rect x="286" y="448" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="448" width="169" height="28" rx="6" fill="#0F766E" />
+  <text x="720" y="468" font-size="16.5" font-weight="800" fill="#0F172A">40.3%</text>
+  <text x="56" y="524" font-size="15.5" font-weight="700" fill="#0F172A">Cited in &gt;=1 AI Answer</text>
+  <text x="56" y="543" font-size="12.5" font-weight="500" fill="#475569">52 of 159 companies</text>
+  <rect x="286" y="510" width="420" height="28" rx="6" fill="#F1F5F9" />
+  <rect x="286" y="510" width="137" height="28" rx="6" fill="#047857" />
+  <text x="720" y="530" font-size="16.5" font-weight="800" fill="#047857">32.7%</text>
+  <!-- Right Panel: Key Finding & Metric Breakdown -->
+  <rect x="800" y="156" width="344" height="184" rx="12" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.5" />
+  <text x="824" y="188" font-size="12.5" font-weight="800" letter-spacing="0.9" fill="#B91C1C">THE CRAWL PARADOX</text>
+  <text x="824" y="258" font-size="60" font-weight="900" fill="#B91C1C">67.3%</text>
+  <text x="824" y="290" font-size="16" font-weight="700" fill="#0F172A">107 of 159 Companies Uncited</text>
+  <text x="824" y="316" font-size="13.5" font-weight="500" fill="#334155">Zero mentions across live buyer prompts</text>
+
+  <rect x="800" y="358" width="344" height="196" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="824" y="388" font-size="13" font-weight="800" letter-spacing="0.8" fill="#1D4ED8">CROSS-ENGINE BENCHMARK SUMMARY</text>
+  <line x1="824" y1="400" x2="1120" y2="400" stroke="#E2E8F0" stroke-width="1" />
+  <text x="824" y="430" font-size="14" font-weight="600" fill="#334155">Perplexity Answer Rate</text>
+  <text x="1120" y="430" text-anchor="end" font-size="14.5" font-weight="800" fill="#0F172A">23.1% (110/477)</text>
+  <text x="824" y="466" font-size="14" font-weight="600" fill="#334155">ChatGPT Answer Rate</text>
+  <text x="1120" y="466" text-anchor="end" font-size="14.5" font-weight="800" fill="#0F172A">20.8% (33/159)</text>
+  <text x="824" y="502" font-size="14" font-weight="600" fill="#334155">Median Visibility Score</text>
+  <text x="1120" y="502" text-anchor="end" font-size="14.5" font-weight="800" fill="#1D4ED8">32 / 100</text>
+  <text x="824" y="538" font-size="14" font-weight="600" fill="#334155">Commercial Schema Gap</text>
+  <text x="1120" y="538" text-anchor="end" font-size="14.5" font-weight="800" fill="#B91C1C">42.7 pts</text>
+
+  <!-- Canonical Editorial Footer -->
+  <rect x="1" y="578" width="1198" height="51" fill="#F8FAFC" />
+  <line x1="1" y1="578" x2="1199" y2="578" stroke="#E2E8F0" stroke-width="1" />
+  <text x="56" y="609" font-size="13.5" font-weight="600" fill="#334155">Source: CitedMetrics US B2B AI Citation Benchmark (n=159, Dec 2026, CC-BY-4.0) | citedmetrics.com/research/</text>
+  <rect x="1008" y="591" width="136" height="24" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1" />
+  <text x="1076" y="607.5" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">CC-BY-4.0 OPEN</text>
+</svg>

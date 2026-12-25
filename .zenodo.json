@@ -1,0 +1,52 @@
+{
+  "title": "CitedMetrics 2026 US B2B AI Search Citation Benchmark Dataset (n=159, Anonymized)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-25",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "King, David",
+      "affiliation": "CitedMetrics"
+    }
+  ],
+  "description": "Anonymized empirical benchmark of 159 US B2B websites across four high-LTV verticals (84 B2B SaaS firms, 28 Cybersecurity MSPs and MSSPs, 27 MedSpa and Dental DSOs, and 20 Personal Injury Law firms) evaluated across 636 live unbranded buying-intent answers from Perplexity Sonar (3 prompts per record) and ChatGPT Web Search (1 prompt per record) collected on 2026-12-24, paired with technical crawlability and structured-data diagnostics (robots.txt AI crawler access, /llms.txt presence, any JSON-LD vs commercial entity Schema.org markup, and server-side HTML readability). Key findings include the 96.2% Crawl Paradox (96.2% allow AI crawlers yet 67.3% received zero brand citations) and the Commercial Schema Gap (83.0% deploy some JSON-LD vs 40.3% commercial entity schema). Strictly anonymized (CM-2026-001 through CM-2026-159) with zero company names, domains, URLs, emails, or geographic locations.",
+  "keywords": [
+    "generative engine optimization",
+    "GEO",
+    "AI search visibility",
+    "ChatGPT Search",
+    "Perplexity",
+    "B2B SaaS",
+    "cybersecurity MSP",
+    "personal injury law",
+    "dental DSO",
+    "robots.txt",
+    "llms.txt",
+    "JSON-LD",
+    "citation benchmark"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://citedmetrics.com/research/",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://citedmetrics.com/methodology/",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://github.com/kingymon1/citedmetrics-check",
+      "relation": "isReferencedBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Strict anonymization policy: zero company names, zero domains, zero URLs, zero emails, and zero geographic identifiers are published. CitedMetrics (https://citedmetrics.com) is an independent done-for-you GEO engineering desk founded by David King and is unrelated to CiteMetrix (citemetrix.com) or Cited (cited.io)."
+}

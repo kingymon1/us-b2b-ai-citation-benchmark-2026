@@ -1,0 +1,186 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-b2b-ai-citation-benchmark-2026",
+  "id": "https://github.com/kingymon1/us-b2b-ai-citation-benchmark-2026",
+  "title": "CitedMetrics 2026 US B2B AI Search Citation Benchmark Dataset (Anonymized, n=159)",
+  "description": "Anonymized open benchmark dataset of 159 US companies across B2B SaaS, Cybersecurity MSPs, Personal Injury Law, and MedSpa/Dental DSOs audited across 636 live Perplexity Sonar and ChatGPT Web Search buyer answers on December 24, 2026.",
+  "version": "1.0.0",
+  "created": "2026-12-25",
+  "homepage": "https://citedmetrics.com/research/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "David King",
+      "role": "author",
+      "organization": "CitedMetrics",
+      "path": "https://citedmetrics.com/about/"
+    }
+  ],
+  "keywords": [
+    "generative-engine-optimization",
+    "ai-search",
+    "citation-benchmark",
+    "chatgpt",
+    "perplexity",
+    "robots-txt",
+    "llms-txt",
+    "json-ld",
+    "b2b-saas",
+    "cybersecurity-msp"
+  ],
+  "resources": [
+    {
+      "name": "dataset-2026-csv",
+      "path": "dataset-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Primary anonymized 159-row x 15-column benchmark table in RFC 4180 CSV format.",
+      "schema": {
+        "primaryKey": "record_id",
+        "fields": [
+          {
+            "name": "record_id",
+            "type": "string",
+            "description": "Opaque anonymized identifier (CM-2026-001 through CM-2026-159).",
+            "constraints": { "required": true, "unique": true, "pattern": "^CM-2026-[0-9]{3}$" }
+          },
+          {
+            "name": "vertical",
+            "type": "string",
+            "description": "US industry cohort slug.",
+            "constraints": {
+              "required": true,
+              "enum": ["b2b-saas", "cybersecurity-msp", "personal-injury-law", "medspa-dental-dso"]
+            }
+          },
+          {
+            "name": "visibility_score",
+            "type": "integer",
+            "description": "Composite AI citation visibility score (0-100).",
+            "constraints": { "required": true, "minimum": 0, "maximum": 100 }
+          },
+          {
+            "name": "cited_any",
+            "type": "boolean",
+            "description": "Whether the audited company was named in at least 1 of 4 live unbranded AI answers.",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "perplexity_cited",
+            "type": "boolean",
+            "description": "Whether the audited company was named in at least 1 of 3 Perplexity Sonar answers.",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "chatgpt_cited",
+            "type": "boolean",
+            "description": "Whether the audited company was named in the ChatGPT Web Search answer.",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "perplexity_answers_cited",
+            "type": "integer",
+            "description": "Count of Perplexity Sonar answers (0-3) naming the audited company.",
+            "constraints": { "required": true, "minimum": 0, "maximum": 3 }
+          },
+          {
+            "name": "perplexity_answers_total",
+            "type": "integer",
+            "description": "Total Perplexity Sonar answers evaluated for this record (3).",
+            "constraints": { "required": true, "minimum": 3, "maximum": 3 }
+          },
+          {
+            "name": "chatgpt_answers_cited",
+            "type": "integer",
+            "description": "Count of ChatGPT Web Search answers (0-1) naming the audited company.",
+            "constraints": { "required": true, "minimum": 0, "maximum": 1 }
+          },
+          {
+            "name": "chatgpt_answers_total",
+            "type": "integer",
+            "description": "Total ChatGPT Web Search answers evaluated for this record (1).",
+            "constraints": { "required": true, "minimum": 1, "maximum": 1 }
+          },
+          {
+            "name": "robots_allows_ai",
+            "type": "boolean",
+            "description": "Whether robots.txt allowed all checked AI crawlers.",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "has_llms_txt",
+            "type": "boolean",
+            "description": "Whether a valid plain-text /llms.txt file was detected.",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "has_jsonld",
+            "type": "boolean",
+            "description": "Whether at least one JSON-LD script block was detected.",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "has_commercial_schema",
+            "type": "boolean",
+            "description": "Whether commercial Schema.org entity markup was detected.",
+            "constraints": { "required": true }
+          },
+          {
+            "name": "ssr_pass",
+            "type": "boolean",
+            "description": "Whether server-rendered HTML passed readability checks without client-side JS.",
+            "constraints": { "required": true }
+          }
+        ]
+      }
+    },
+    {
+      "name": "dataset-2026-parquet",
+      "path": "dataset-2026.parquet",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "description": "Strongly-typed Snappy-compressed Apache Parquet edition of dataset-2026 (159 rows x 15 columns) for Hugging Face, DuckDB, PyArrow, Pandas, and Polars."
+    },
+    {
+      "name": "dataset-2026-json",
+      "path": "dataset-2026.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "Complete self-describing JSON bundle containing metadata, schema definitions, pre-computed summaries, and all 159 anonymized records."
+    },
+    {
+      "name": "vertical-summary-csv",
+      "path": "vertical-summary.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Cohort-level summary table covering overall (n=159) and all 4 US verticals."
+    },
+    {
+      "name": "vertical-summary-json",
+      "path": "vertical-summary.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "Machine-readable cohort summary JSON matching vertical-summary.csv."
+    },
+    {
+      "name": "prompt-templates-json",
+      "path": "prompt-templates.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "Unbranded commercial buyer prompt templates and engine evaluation configuration for all 4 US verticals."
+    }
+  ]
+}
