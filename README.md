@@ -138,12 +138,12 @@ print(ds.num_rows)  # Expected: 159
 
 ### Python: Kaggle
 
-The Kaggle dataset slug is `davidking100/us-b2b-ai-citation-benchmark-2026`.
+The live Kaggle dataset slug is `davekingdavidking/us-b2b-ai-citation-benchmark-2026-n159` ([view on Kaggle](https://www.kaggle.com/datasets/davekingdavidking/us-b2b-ai-citation-benchmark-2026-n159)).
 
 ```python
 import kagglehub
 
-path = kagglehub.dataset_download("davidking100/us-b2b-ai-citation-benchmark-2026")
+path = kagglehub.dataset_download("davekingdavidking/us-b2b-ai-citation-benchmark-2026-n159")
 print(path)
 ```
 

@@ -1,6 +1,6 @@
 {
   "title": "US B2B AI Citation Benchmark 2026 (n=159)",
-  "id": "davidking100/us-b2b-ai-citation-benchmark-2026",
+  "id": "davekingdavidking/us-b2b-ai-citation-benchmark-2026-n159",
   "subtitle": "Anonymized AI search citation and technical audit benchmark across 159 firms",
   "description": "Anonymized CC-BY-4.0 empirical dataset measuring live Perplexity Sonar (477 answers) and ChatGPT Web Search (159 answers) brand citations alongside technical AI-readability checks (robots.txt crawler access, /llms.txt, generic vs commercial JSON-LD schema, and SSR pass rates) across 159 US B2B companies in four verticals (84 B2B SaaS, 28 Cybersecurity MSPs, 27 MedSpa and Dental DSOs, 20 Personal Injury Law firms), collected on 2026-12-24. Key findings: 96.2% allow AI crawlers yet 67.3% received zero citations; 83.0% deploy JSON-LD yet only 40.3% deploy commercial entity schema. Strictly zero PII, zero domains, and zero company names. Published by CitedMetrics (https://citedmetrics.com/research/) with reproducible scripts at https://github.com/kingymon1/us-b2b-ai-citation-benchmark-2026.",
   "isPrivate": false,
