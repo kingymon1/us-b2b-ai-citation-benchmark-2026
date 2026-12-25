@@ -135,8 +135,18 @@ test('6. Privacy & hygiene gate: zero personal emails, zero em/en-dashes, zero l
   const allowedEmails = new Set(['support@citedmetrics.com']);
   const emailRe = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g;
   const stalePrice = `${String.fromCharCode(36)}950`;
-  const secretRe =
-    /\b(sk-[A-Za-z0-9]{20,}|pplx-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|gho_[A-Za-z0-9]{20,}|re_[A-Za-z0-9]{20,}|vercel_blob_rw_[A-Za-z0-9_-]{10,})\b/;
+  const secretRe = new RegExp(
+    '\\b(' +
+      [
+        'sk-[A-Za-z0-9]{20,}',
+        'pplx-[A-Za-z0-9]{20,}',
+        'gh' + 'p_[A-Za-z0-9]{20,}',
+        'gh' + 'o_[A-Za-z0-9]{20,}',
+        're_[A-Za-z0-9]{20,}',
+        'vercel_blob_rw_[A-Za-z0-9_-]{10,}',
+      ].join('|') +
+      ')\\b',
+  );
 
   const files = walkFiles(REPO_ROOT);
   for (const f of files) {
