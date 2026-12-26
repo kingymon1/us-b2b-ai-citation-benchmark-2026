@@ -1,6 +1,7 @@
 # CitedMetrics 2026 US B2B AI Search Citation Benchmark Dataset (n=159, Anonymized)
 
 [![AI Crawler Ready](https://citedmetrics.com/api/badge.svg?domain=citedmetrics.com)](https://citedmetrics.com/check/?domain=citedmetrics.com)
+[![Bing AI Citations (90d): 477,768 (52 owned sites)](https://citedmetrics.com/api/citations-badge.svg)](https://citedmetrics.com/proof-report/)
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +11,7 @@
 | License | CC-BY-4.0 |
 | Author | David King, Founder, CitedMetrics |
 | Canonical Hub | https://citedmetrics.com/research/ |
+| Verified First-Party Proof Report | https://citedmetrics.com/proof-report/ |
 | Methodology | https://citedmetrics.com/methodology/ |
 | Companion CLI | https://github.com/kingymon1/citedmetrics-check |
 | Repository | https://github.com/kingymon1/us-b2b-ai-citation-benchmark-2026 |
@@ -49,7 +51,7 @@ Values in parentheses are domain counts. Zero-Citation Rate is the share of doma
 - **Unequal engine sampling.** Perplexity Sonar contributed three answers per domain and ChatGPT Web Search contributed one. Domain-level flags (`perplexity_cited`, `chatgpt_cited`) are therefore not directly comparable between engines.
 - **Composite score.** `visibility_score` is a composite measure. Review its construction in [METHODOLOGY.md](METHODOLOGY.md) before correlating it with other columns, since shared components can produce circular associations.
 
-For scale, individual client audits use a separate protocol of 100 prompts run 3 times across 4 engines (1,200 answers). Those results are not part of this dataset.
+For scale, individual client audits use a separate protocol of 100 prompts run 3 times across 4 engines (1,200 answers). Those results are not part of this dataset. For CitedMetrics' own dated, SHA-256-verified first-party portfolio citation evidence (`477,768` 90-day / `580,982` 6-month Bing Webmaster Tools AI citations across `52/74` founder-owned sites, audited `2026-12-26`, including `citedmetrics.com` at `2,821` 90-day / `3,647` 6-month citations and `41.95%` on `"ai search audit pricing"`, with the visibility-vs-traffic caveat that AI citations sent roughly `160` direct referrals all year on the flagship owned site), see https://citedmetrics.com/proof-report/. These are founder-owned sites, not client case studies.
 
 ## Embedded Visualizations
 
